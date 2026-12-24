@@ -1,0 +1,18 @@
+Item,Part Number / SKU,Category,Pack Qty,Pack Price ($),Fraction Used per Pump,Cost per Pump ($),Supplier Link,Notes
+"NEMA 17 Stepper Motor (1.5 A, 42 Ncm)",17HE15-1504S,Motion,1,4.72,1.0,4.72,https://www.omc-stepperonline.com/e-series-nema-17-bipolar-42ncm-59-49oz-in-1-5a-42x42x38mm-4-wires-w-1m-cable-connector-17he15-1504s,1 motor per pump (unit price listed)
+M3 Heat-Set Inserts (Assortment),B0H98LFPQ9,Fasteners,1,9.99,0.1,1.0,https://www.amazon.com/dp/B0H98LFPQ9,Estimated ~30 inserts per pump (10% of pack)
+M3 304 SS Screw & Nut Assortment,UPC: 716597887350,Fasteners,1,9.99,0.0857,0.86,https://www.amazon.com/dp/B0FG2CT35D,Estimated ~30 pcs per pump (8.6% of pack)
+SUNLU PETG Filament 1.75mm (4 kg Pack),B0D1KC72YP,Structure,1,37.99,0.125,4.75,https://www.amazon.com/dp/B0D1KC72YP,~500 g per pump (12.5% of 4 kg pack)
+608RS Ball Bearings (Bulk Pack),608RS,Motion,1,10.44,0.08,0.84,https://www.temu.com/,"11 bearings/pump: 2 shaft brace, 6 rotor rollers, 3 planetary gear (verify Temu pack size/source)"
+"TPV Tubing, 1/8"" ID x 1/4"" OD (25 ft)",51225K22,Fluidics,1,12.25,0.08,0.98,https://www.mcmaster.com/51225K22/,~2 ft per pump (application-dependent)
+"Mean Well LRS-350-24 PSU (24V, 14.6A)",B013ETVO12,Electronics,1,33.49,0.1111,3.72,https://www.amazon.com/dp/B013ETVO12,Shared across 9 pumps (1.5A/motor; 13.5A total of 14.6A max)
+TMC2209 Stepper Driver (4-Pack),TMC2209,Electronics,1,26.43,0.25,6.61,https://biqu.equipment/products/btt-tmc2209-stepper-driver,1 driver per pump
+STM32 Nucleo-F446RE Dev Board,NUCLEO-F446RE,Electronics,1,18.82,0.1111,2.09,https://www.digikey.com/en/products/detail/stmicroelectronics/NUCLEO-F446RE/5347712,Shared across 9 pumps (supports up to 20 drivers; limited by PSU)
+M8 x 1.25 Bolts (Torque Transfer),B0DCYHGLVQ,Fasteners,1,8.99,0.15,1.35,https://www.amazon.com/dp/B0DCYHGLVQ,3 M8 bolts per pump (label corrected from Hex Nuts)
+M8 x 1.25 Hex Nuts (Torque Transfer),B0CQJJ8Z61,Fasteners,1,9.99,0.0333,0.33,https://www.amazon.com/dp/B0CQJJ8Z61,3 M8 hex nuts per pump
+"304 SS Dowel Pins, M8 x 18mm (15-Pack)",B0F6CVX5CN,Fasteners,1,8.69,0.2,1.74,https://www.amazon.com/dp/B0F6CVX5CN,3 pins per pump to retain bearings in rotor
+5mm Hex Coupling Shaft (10-Pack),B0CDZPRB7X,Motion,1,12.39,0.1,1.24,https://www.amazon.com/dp/B0CDZPRB7X,1 shaft per pump (couples planetary gear output to rotor)
+6 ft 16 AWG 3-Prong Power Cord,B06XRKXLVV,Electronics,1,10.99,0.1111,1.22,https://www.amazon.com/dp/B06XRKXLVV,Shared across 9 pumps (feeds Mean Well PSU)
+"100 uF Electrolytic Capacitor, 35V",399-15741-ND,Electronics,1,0.27,1.0,0.27,https://www.digikey.com/en/products/detail/kemet/ESL107M035AE3AA/7427056,Decoupling cap across driver VMOT/GND (corrected from 3V to 35V rating)
+22 AWG Solid Wire Kit (6 Colors x 30 ft),B07TX6BX47,Electronics,1,16.19,0.0278,0.45,https://www.amazon.com/dp/B07TX6BX47,~5 ft per pump (conservative estimate)
+ELEGOO Double-Sided PCB (32-Pack),B072Z7Y19F,Electronics,1,8.99,0.03125,0.28,https://www.amazon.com/dp/B072Z7Y19F,1 perfboard per pump
